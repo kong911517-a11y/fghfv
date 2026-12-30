@@ -1,0 +1,6 @@
+{
+  "name": "SSEWA SMC Pro",
+  "description": "Institutional Smart Money Concepts trading suite with automated OpenMarket access, Gemini AI chart analyzer, live signals, performance backtesting, and Discord/Telegram webhooks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
